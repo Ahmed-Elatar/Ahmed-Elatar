@@ -1,18 +1,14 @@
 <h1 align="center">Hi 👋, I'm Ahmed Mohamed Elatar</h1>
-<h3 align="center">Software Engineer</h3>
+<h3 align="center">Data Analyst </h3>
 
 
-- 🌱 As a Software Developer specializing in Django, I have honed my skills in backend development .
- I was part of a dynamic team at a global financial technology company that builds infrastructures for the digital economy.
- I worked on developing and maintaining Paymob’s fraud solution.
+🌱 As a Data Analyst with a strong technical background in software development, I specialize in transforming raw data into meaningful insights that support data-driven decision-making.
 
-Over this project, I have not only deepened my knowledge of Django, FastApi, and  Javascript. 
-My responsibilities have ranged from developing new functionalities in Django applications and ensuring code quality through rigorous testing to troubleshooting and resolving complex bugs. 
-I take pride in my proactive involvement in managing the CI/CD process via GitHub Actions, which has significantly optimized the efficiency of our software development lifecycle.
+I have experience working with SQL, Python, Pandas, and data visualization tools, analyzing complex datasets, developing reports, and building analytical solutions. My background in backend development has also given me a strong understanding of databases, data structures, and data processing.
 
-Driven by a constant thirst for learning and a keen eye for detail, I aim to bring value to teams that champion innovation, collaboration, and excellence in software development.
+Throughout my professional journey, I have worked with financial technology data, gaining exposure to real-world business processes and complex datasets. I enjoy writing optimized SQL queries, performing exploratory data analysis, identifying trends and patterns, and translating business requirements into actionable insights.
 
-I am currently exploring new opportunities that allow me to further expand my technical expertise and make a substantial impact. I am particularly interested in roles that offer challenging problems, opportunities for growth, and a collaborative and innovative work environment. If you believe I could be a fit for your team or project, I invite you to reach out to me directly. I look forward to connecting and discussing potential collaborations.**
+I am particularly interested in leveraging data analytics to solve business problems, improve operational efficiency, and support strategic decisions. I continuously strive to expand my expertise in data analytics, business intelligence, and data engineering.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmed-elatar&label=Profile%20views&color=0e75b6&style=flat" alt="ahmed-elatar" /> </p>
 
