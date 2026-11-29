@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ahmed Mohamed Elatar</h1>
-<h3 align="center">Junior Software Engineer</h3>
+<h3 align="center">Software Engineer</h3>
 
 
-- 🌱 As a Junior Software Developer specializing in Django, I have honed my skills in backend development .
+- 🌱 As a Software Developer specializing in Django, I have honed my skills in backend development .
  I was part of a dynamic team at a global financial technology company that builds infrastructures for the digital economy.
  I worked on developing and maintaining Paymob’s fraud solution.
 
